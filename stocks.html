@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PulseDesk | Stocks Explorer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="ambient-grid"></div>
+
+  <header class="topbar">
+    <div class="brand">
+      <span class="brand-mark">P</span>
+      <div>
+        <strong>PulseDesk</strong>
+        <span>Stocks explorer</span>
+      </div>
+    </div>
+
+    <nav class="topnav">
+      <a href="index.html">Dashboard</a>
+      <a href="stocks.html">Stocks</a>
+      <a href="#leaders">Leaders</a>
+      <a href="#ideas">Ideas</a>
+    </nav>
+
+    <button class="account-pill">Pro Mode</button>
+  </header>
+
+  <main class="dashboard">
+    <section class="stocks-hero panel">
+      <div>
+        <p class="eyebrow">Fictional stock board</p>
+        <h1>Explore market leaders inside the PulseDesk universe.</h1>
+        <p class="hero-text">
+          A dark stock explorer with made-up company names, fake prices, and simulated intraday chart shapes.
+        </p>
+      </div>
+
+      <div class="stocks-hero-meta">
+        <article>
+          <span>Tracked names</span>
+          <strong>24</strong>
+        </article>
+        <article>
+          <span>Advancers</span>
+          <strong class="up">15</strong>
+        </article>
+        <article>
+          <span>Decliners</span>
+          <strong class="down">9</strong>
+        </article>
+      </div>
+    </section>
+
+    <section id="leaders" class="panel stocks-panel">
+      <div class="panel-head stocks-head">
+        <div>
+          <p class="section-label">Explorer</p>
+          <h2>Market leaders</h2>
+        </div>
+      </div>
+
+      <div class="stocks-toolbar">
+        <label class="search-shell">
+          <span>Search</span>
+          <input id="stock-search" type="search" placeholder="Search symbol or company">
+        </label>
+
+        <div class="filter-chips" role="group" aria-label="Stock filters">
+          <button class="filter-chip active" data-filter="all">All</button>
+          <button class="filter-chip" data-filter="up">Gainers</button>
+          <button class="filter-chip" data-filter="down">Decliners</button>
+          <button class="filter-chip" data-filter="large">Large Cap</button>
+        </div>
+      </div>
+
+      <div class="stocks-table">
+        <div class="stocks-table-head">
+          <span>Name</span>
+          <span>Market Cap</span>
+          <span>Price</span>
+          <span>Market</span>
+          <span>24h</span>
+          <span></span>
+        </div>
+
+        <article class="stock-row" data-trend="down" data-size="large" data-symbol="NRVA" data-company="Nova Robotics">
+          <div class="stock-name">
+            <span class="stock-logo mint" aria-hidden="true">
+              <svg viewBox="0 0 48 48">
+                <rect x="8" y="8" width="32" height="32" rx="12"></rect>
+                <path d="M17 31V17h4l10 9V17h4v14h-4l-10-9v9z"></path>
+              </svg>
+            </span>
+            <div>
+              <strong>NRVA</strong>
+              <span>Nova Robotics</span>
+            </div>
+          </div>
+          <span>$842B</span>
+          <span>$184.22</span>
+          <div class="sparkline red-line">
+            <span class="spark-track"></span>
+            <svg viewBox="0 0 120 48" aria-hidden="true">
+              <path d="M2 10 L18 14 L28 12 L42 19 L58 24 L72 31 L86 36 L102 30 L118 34"></path>
+            </svg>
+          </div>
+          <span class="down">-0.84%</span>
+          <button class="trade-chip">Trade</button>
+        </article>
+
+        <article class="stock-row" data-trend="down" data-size="large" data-symbol="QBIT" data-company="Quantum Bridge">
+          <div class="stock-name">
+            <span class="stock-logo blue" aria-hidden="true">
+              <svg viewBox="0 0 48 48">
+                <circle cx="24" cy="24" r="16"></circle>
+                <path d="M24 15a9 9 0 1 0 6.2 15.5L35 35"></path>
+              </svg>
+            </span>
+            <div>
+              <strong>QBIT</strong>
+              <span>Quantum Bridge</span>
+            </div>
+          </div>
+          <span>$516B</span>
+          <span>$92.16</span>
+          <div class="sparkline red-line">
+            <span class="spark-track"></span>
+            <svg viewBox="0 0 120 48" aria-hidden="true">
+              <path d="M2 12 L16 13 L28 15 L42 14 L58 20 L72 26 L88 28 L102 27 L118 31"></path>
+            </svg>
+          </div>
+          <span class="down">-1.30%</span>
+          <button class="trade-chip">Trade</button>
+        </article>
+
+        <article class="stock-row" data-trend="up" data-size="mid" data-symbol="ALTO" data-company="Alto Energy">
+          <div class="stock-name">
+            <span class="stock-logo amber" aria-hidden="true">
+              <svg viewBox="0 0 48 48">
+                <path d="M24 10l12 26h-5l-2.2-5h-9.6L17 36h-5zm2.6 17-2.6-6.1-2.6 6.1z"></path>
+              </svg>
+            </span>
+            <div>
+              <strong>ALTO</strong>
+              <span>Alto Energy</span>
+            </div>
+          </div>
+          <span>$298B</span>
+          <span>$48.05</span>
+          <div class="sparkline green-line">
+            <span class="spark-track"></span>
+            <svg viewBox="0 0 120 48" aria-hidden="true">
+              <path d="M2 36 L18 24 L28 26 L42 20 L58 18 L72 16 L88 14 L102 11 L118 13"></path>
+            </svg>
+          </div>
+          <span class="up">+2.10%</span>
+          <button class="trade-chip">Trade</button>
+        </article>
+
+        <article class="stock-row" data-trend="up" data-size="large" data-symbol="LUMN" data-company="Lumen Freight">
+          <div class="stock-name">
+            <span class="stock-logo violet" aria-hidden="true">
+              <svg viewBox="0 0 48 48">
+                <path d="M16 12h6v19h12v5H16z"></path>
+              </svg>
+            </span>
+            <div>
+              <strong>LUMN</strong>
+              <span>Lumen Freight</span>
+            </div>
+          </div>
+          <span>$1.12T</span>
+          <span>$211.80</span>
+          <div class="sparkline green-line">
+            <span class="spark-track"></span>
+            <svg viewBox="0 0 120 48" aria-hidden="true">
+              <path d="M2 34 L16 30 L28 22 L42 18 L58 14 L72 12 L88 15 L102 12 L118 9"></path>
+            </svg>
+          </div>
+          <span class="up">+6.20%</span>
+          <button class="trade-chip">Trade</button>
+        </article>
+
+        <article class="stock-row" data-trend="down" data-size="large" data-symbol="VRTX" data-company="Vertex Cloud">
+          <div class="stock-name">
+            <span class="stock-logo teal" aria-hidden="true">
+              <svg viewBox="0 0 48 48">
+                <path d="M12 14h6l6 18 6-18h6L28 36h-8z"></path>
+              </svg>
+            </span>
+            <div>
+              <strong>VRTX</strong>
+              <span>Vertex Cloud</span>
+            </div>
+          </div>
+          <span>$404B</span>
+          <span>$67.40</span>
+          <div class="sparkline red-line">
+            <span class="spark-track"></span>
+            <svg viewBox="0 0 120 48" aria-hidden="true">
+              <path d="M2 14 L18 16 L32 20 L48 24 L64 29 L80 28 L96 32 L108 27 L118 35"></path>
+            </svg>
+          </div>
+          <span class="down">-0.90%</span>
+          <button class="trade-chip">Trade</button>
+        </article>
+
+        <article class="stock-row" data-trend="up" data-size="mid" data-symbol="SYNA" data-company="Synapse Motors">
+          <div class="stock-name">
+            <span class="stock-logo rose" aria-hidden="true">
+              <svg viewBox="0 0 48 48">
+                <path d="M33 16c-1.8-2.3-4.7-3.5-8.3-3.5-5.1 0-8.7 2.5-8.7 6.2 0 8.5 13.8 4 13.8 8.6 0 1.7-1.7 2.8-4.4 2.8-2.6 0-5.1-.9-7.1-2.6l-3 3.4c2.5 2.3 6.2 3.6 10 3.6 5.8 0 9.6-2.6 9.6-6.6 0-8.8-13.8-4.4-13.8-8.8 0-1.5 1.5-2.4 3.9-2.4 2 0 4.2.7 6 2.1z"></path>
+              </svg>
+            </span>
+            <div>
+              <strong>SYNA</strong>
+              <span>Synapse Motors</span>
+            </div>
+          </div>
+          <span>$188B</span>
+          <span>$39.72</span>
+          <div class="sparkline green-line">
+            <span class="spark-track"></span>
+            <svg viewBox="0 0 120 48" aria-hidden="true">
+              <path d="M2 40 L16 35 L30 31 L44 26 L58 22 L74 18 L88 16 L102 13 L118 15"></path>
+            </svg>
+          </div>
+          <span class="up">+3.48%</span>
+          <button class="trade-chip">Trade</button>
+        </article>
+      </div>
+
+      <p class="stocks-empty" id="stocks-empty" hidden>No matching fictional stocks found.</p>
+    </section>
+
+    <section id="ideas" class="lower-grid">
+      <article class="panel news-panel">
+        <div class="panel-head">
+          <div>
+            <p class="section-label">Trade ideas</p>
+            <h2>Pulse themes</h2>
+          </div>
+        </div>
+
+        <div class="news-list">
+          <article>
+            <span class="news-time">Theme</span>
+            <div>
+              <strong>AI infrastructure basket strengthens on fake momentum</strong>
+              <p>NRVA and QBIT remain the most active names on the board today.</p>
+            </div>
+          </article>
+          <article>
+            <span class="news-time">Theme</span>
+            <div>
+              <strong>Logistics and industrial automation show steady inflows</strong>
+              <p>LUMN and SYNA continue to outperform the broader fictional market.</p>
+            </div>
+          </article>
+        </div>
+      </article>
+
+      <article class="panel orders-panel">
+        <div class="panel-head">
+          <div>
+            <p class="section-label">Shortcut</p>
+            <h2>Back to terminal</h2>
+          </div>
+        </div>
+
+        <div class="stocks-sidecard">
+          <p>Move back to the live market dashboard and continue exploring fictional trade flow.</p>
+          <a href="index.html" class="primary-button inline-link">Open dashboard</a>
+        </div>
+      </article>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
